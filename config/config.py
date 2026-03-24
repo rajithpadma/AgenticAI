@@ -11,7 +11,7 @@ load_dotenv()
 # =============================================================================
 # API KEYS
 # =============================================================================
-OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "your-api-key")
+OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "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")
 OPENROUTER_API_URL = "https://openrouter.ai/api/v1"
 
 # 🔥 EXISTING (KEPT)
